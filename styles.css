@@ -262,6 +262,23 @@ p { margin: 0 0 1.1rem; }
   html { scroll-behavior: auto; }
 }
 
+/* ---------- Tour meta / availability note ---------- */
+.tour-meta { font-size: 0.82rem; color: rgba(250, 247, 240, 0.62); letter-spacing: 0.03em; margin-top: 0.2rem; }
+.avail-note {
+  font-size: 0.85rem; color: var(--gold-300);
+  background: rgba(201, 164, 92, 0.08); border: 1px solid var(--line);
+  border-radius: 10px; padding: 0.7rem 0.9rem; margin-top: 0.9rem;
+}
+
+/* ---------- FAQ ---------- */
+.faq-list { display: grid; gap: 1.2rem; }
+.faq-item {
+  border: 1px solid var(--line); border-radius: var(--radius);
+  padding: 1.6rem 1.8rem; background: rgba(6, 13, 26, 0.5);
+}
+.faq-item h3 { font-size: 1.15rem; margin-bottom: 0.4rem; }
+.faq-item p { margin: 0; font-size: 0.95rem; color: rgba(250, 247, 240, 0.72); }
+
 /* ---------- Responsive ---------- */
 @media (max-width: 860px) {
   .nav {

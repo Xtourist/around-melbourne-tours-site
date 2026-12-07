@@ -1,31 +1,79 @@
 # Build summary — Around Melbourne Tours replacement site
-Built 2026-12-07. Ready to deploy on GitHub Pages. NOT deployed anywhere.
+Built 2026-12-07, corrected later the same day to match the FareHarbor
+dashboard audit. Ready to deploy on GitHub Pages. NOT deployed anywhere.
 Live site and FareHarbor were NOT touched.
 
 ## Files
-- `index.html` — home page: hero, 5 bookable tours, "More private tours" enquiry list, About, Contact
-- `tours.html` — tours page with the same 5 bookable tours
+- `index.html` — home page: hero, 6 bookable tours, Transports section,
+  "More private tours" enquiry list, About, FAQ, Contact
+- `tours.html` — tours page with the same 6 bookable tours + Transports section
 - `terms.html` — Terms and Conditions (placeholder — full terms are those shown in FareHarbor at booking)
-- `styles.css` — navy + gold design, hand-rolled, no framework
+- `styles.css` — navy + gold design, hand-rolled, no framework (plus
+  `.tour-meta`, `.avail-note`, `.faq-list`/`.faq-item` styles)
 - `script.js` — mobile nav, sticky header, scroll reveal, footer year
 - `sitemap.xml`, `robots.txt`, `CNAME` (contains `aroundmelbournetours.com`)
 - `assets/img/logo.png` — real AR Tours logo (transparent PNG)
 - `assets/img/twelve-apostles.jpg`, `loch-ard-gorge.jpg`, `bay-of-islands.jpg` — real photos, Wikimedia Commons, CC BY-SA 4.0 (credited in footer)
 - `DEPLOY-GUIDE.md` — repo → Pages → DNS steps for Monica to follow at the end
 
-## Bookable tours (the ONLY ones listed as bookable — verified live in the FareHarbor modal 2026-12-07, "From" prices in AUD)
-1. Great Ocean Road Private Luxury Tour — From $1,713.64
-2. Great Ocean Road Small-Group Tour — From $209.85
-3. Phillip Island Tour — From $209.85
-4. Great Ocean Road Tour — From $209.85
-5. Private Transfers — From $1,000.00
+## Bookable tours (corrected 2026-12-07 to the FareHarbor DASHBOARD audit —
+## "From" prices in AUD, grid From price which includes fees)
+1. Great Ocean Road Private Luxury Tour — From $1,713.64 — up to 7 guests, $1,625 base, 12h, 7:30am–7:30pm
+2. Great Ocean Road Small-Group Tour — From $209.85 — $199 per person, 12h, 7:30am–7:30pm — Book Now uses the one verified per-item link items/672537/
+3. Puffing Billy & Dandenong Ranges Private Luxury Day Tour — From $1,581.82 — up to 6 guests, $1,500 base, 8h, 8:30am–4:30pm
+4. Phillip Island Penguin Parade Private Luxury Day Tour — From $2,108.04 — up to 6 guests, $1,999 base, 9h, 1pm–10pm
+5. Private Transfers / Pick-Up & Drop-Off (Melbourne & Airport) — From $263.64 — 1–5 guests, $250 base, 2-hour slots, 6am–6pm
+6. Private Tour Around Melbourne — From $2,108.04 — $1,999 / $2,500 tiers, 10h — listed with an "Ask Us" button (NOT Book Now) and a note that availability is still being confirmed: the dashboard shows online booking On but also "No availability schedules created yet". Do not promote it as bookable until availability is confirmed.
 
-Every Book Now button (14 across index + tours, plus nav/hero) links to
-`https://fareharbor.com/embeds/book/aroundmelbournetours/` and the standard
+Every Book Now button links to
+`https://fareharbor.com/embeds/book/aroundmelbournetours/` (with
+`?full-items=yes` on the Small-Group per-item link) and the standard
 FareHarbor lightframe script (`https://fareharbor.com/embeds/api/v1/?autolightframe=yes`)
 is included on index.html and tours.html, so the booking list opens on-site.
-The per-item FareHarbor URLs were not invented — all buttons go to the single
-booking list, which is the verified public embed URL.
+No per-item FareHarbor URLs were invented except the one verified example
+above (items/672537/).
+
+## Correction note — the first build was wrong, this is the fix
+The first build (2026-12-07 morning) copied the OLD site's public FareHarbor
+popup, which showed "Phillip Island Tour From $209.85", "Great Ocean Road
+Tour From $209.85" and "Private Transfers From $1,000". NONE of those match
+the FareHarbor dashboard audit later that day (read-only, company AR Luxury
+Tours): there is no $209.85 Phillip Island tour and no $209.85 Great Ocean
+Road Tour item in the dashboard, Phillip Island Private is $2,108.04, and
+Private Transfers is From $263.64. The popup prices are NOT used anywhere on
+the site now, and the two phantom tours were removed. The discrepancy between
+the popup and the dashboard is still unresolved — check the live booking page
+against the dashboard before launch.
+The first build also missed the Puffing Billy & Dandenong Ranges tour and the
+Phillip Island Private tour, and wrongly said the Private Luxury tour took
+up to 11 guests (it is up to 7). All fixed in this revision.
+
+## Private / offline drafts — NOT listed as bookable
+Great Ocean Road Private Luxury Tour (copy) x2 ($1,025, inactive), Melbourne
+Wine Tasting Tour, Sunset City Tour, 3-Day Great Ocean Road Adventure, and a
+second Private Tour Around Melbourne — no prices set. They stay off the site
+until Monica decides to price, schedule and publish them.
+
+## Transports section (index + tours)
+Private Transfers (bookable, above) plus enquiry-only lines, all "Ask us for
+a quote" with a mailto link — no prices invented, no fake Book Now: Airport ↔
+hotel transfers; Melbourne Airport (Tullamarine) ↔ Avalon Airport; Hotel →
+Yarra Valley winery; Hotel → golf course (any Melbourne course); point-to-point
+transfers anywhere in Melbourne. Fleet note: 5-seater up to 5 guests,
+12-seater for 6–12. Draft transport prices for FareHarbor are in
+~/workspace/fareharbor-around-melbourne/utilisation-and-transports-plan-2026-12-07.md
+— proposals only, NOT on the site.
+
+## SEO + AEO
+- Title + meta description on index and tours pages (tours page updated to
+  name Puffing Billy, Phillip Island Private and Private Tour Around Melbourne).
+- JSON-LD on index: LocalBusiness (name Around Melbourne Tours, phone
+  +61 400 044 004, 52 Spencer Street, Melbourne, info@theartours.com) plus a
+  FAQPage schema answering: private GOR price, airport transfers, vehicle
+  sizes, how to book — all answers from verified facts only. The same four
+  questions are also shown as a visible FAQ section on the home page.
+- sitemap.xml verified — still accurate (index, tours, terms; Transports and
+  FAQ are sections on those pages, not new pages).
 
 ## "More private tours" section (enquiry only — no prices, no Book Now)
 17 tours named with an "Ask us" mailto link: GOR Private Reverse, Penguin
@@ -64,11 +112,17 @@ Dive, Twelve Apostles Helicopter Option.
 - The FareHarbor lightframe script was included but NOT tested against the
   live FareHarbor modal in a browser — the plain links to the booking URL
   work regardless, so booking is not dependent on the script.
-- Whether "From $1,713.64" etc. are per-group or per-person prices — the site
-  does not state either; the booking system shows the exact price at booking.
-  If Monica confirms per-group/per-person, the cards can be labelled.
+- Per-group vs per-person is now labelled from the audit where known:
+  Small-Group is $199 per person; the private tours show a single price for
+  the group size stated (up to 7 / up to 6 / 1–5 guests). The booking system
+  shows the exact price at booking.
 - The 17 "more private tours" are not in FareHarbor yet — they stay enquiry-only
-  until added there (needs the FareHarbor login, still not in the Secure Vault).
-- No real Phillip Island or transfers photo — placeholders used (see above).
-- Deploy step (GitHub repo + Pages + DNS) is Monica's at the end, per
-  DEPLOY-GUIDE.md. Nothing has been deployed.
+  until added there (needs the correct FareHarbor login — the one saved on
+  7 Dec was rejected by FareHarbor; Monica signed in herself for the audit).
+- No real Phillip Island, Puffing Billy or transfers photo — gradient
+  placeholders used (see above). Swap in Monica's real photos when available.
+- Private Tour Around Melbourne availability: dashboard says "No availability
+  schedules created yet" — verify before promoting it as bookable.
+- Deploy step (GitHub repo under Xtourist + Pages + DNS) is in progress
+  separately; the new site must be re-uploaded from this corrected version,
+  not the first build. Nothing has been deployed.
