@@ -126,3 +126,8 @@ Dive, Twelve Apostles Helicopter Option.
 - Deploy step (GitHub repo under Xtourist + Pages + DNS) is in progress
   separately; the new site must be re-uploaded from this corrected version,
   not the first build. Nothing has been deployed.
+
+## Update 2026-12-07 14:34 — transfer markets (Monica approved)
+- Transports section expanded on both pages: Werribee → Tullamarine/Avalon, west-side suburbs (Werribee, Tarneit, Truganina, Point Cook, Hoppers Crossing, Footscray, Sunshine) → airport, school transfers, Geelong ↔ Melbourne CBD party transfers, limousine hire — all enquiry-only "Ask us for a quote", no prices invented, no fake Book Now.
+- FAQ expanded (10 Q&As on index, 7 on tours) with matching FAQPage JSON-LD; titles/meta now cover airport transfers, Werribee, Geelong. No 24/7, flight-tracking, meet-and-greet, rating or experience claims added.
+- Tour prices unchanged (6 bookable tours at audit prices). Files NOT yet re-uploaded to the Xtourist repo — upload needed before these changes go live on the preview link.
