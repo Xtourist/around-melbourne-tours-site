@@ -202,3 +202,35 @@ Dive, Twelve Apostles Helicopter Option.
   & Puffing Billy Private, Twelve Apostles Helicopter Option (add-on).
 - Files NOT yet re-uploaded to the Xtourist repo — upload needed before these
   changes go live on the preview link.
+
+## Media update — 2026-12-07 (real photos + videos, local only, not yet uploaded)
+
+All photos/videos are genuine Wikimedia Commons photographs and footage of the
+actual places, per `~/workspace/fareharbor-around-melbourne/media/MANIFEST.md`
+(full credits there). Photos were web-optimised on copy (max 1600px wide,
+quality 82); videos copied as-is. `peninsula-hot-springs.jpg` was NOT copied
+(600x450, too small for a card).
+
+- Cards now with real photos (both pages): Puffing Billy & Dandenong
+  (puffing-billy-steam.jpg), Phillip Island Penguin Parade (penguin-parade.jpg),
+  Private Transfers (melbourne-skyline.jpg), Puffing Billy & Penguin Parade
+  (puffing-billy-train.jpg), Customizable (melbourne-skyline.jpg), Grampians
+  (boroka-lookout.jpg), Glimpse (split-point-lighthouse.jpg — NOT a Twelve
+  Apostles photo), Cruise Shore Excursion (station-pier-cruise-ship.jpg),
+  Mornington Peninsula (arthurs-seat-lookout.jpg), 2-Day (mackenzie-falls.jpg),
+  3-Day (pinnacle-grampians.jpg), Wine Tasting (domaine-chandon-vineyard.jpg),
+  Sunset City (royal-arcade.jpg), Airport Transfer MEL→CBD and Tullamarine→
+  Avalon (melbourne-airport.jpg). Shipwreck Coast keeps Bay of Islands;
+  Deep Dive keeps Twelve Apostles.
+- New "Watch" section on index.html (after the tours grid): two videos with
+  controls, preload="none", no autoplay — puffing-billy-train.webm (poster:
+  puffing-billy-train.jpg) and great-ocean-road-coast.webm (poster:
+  twelve-apostles.jpg). Videos live in assets/video/.
+- Footer now credits "Photos: Wikimedia Commons contributors (CC BY / CC BY-SA)
+  — see the media manifest for credits" alongside the existing Great Ocean
+  Road photo credit.
+- Still without a photo: Sovereign Hill & Ballarat (venue gate — Monica's own
+  real photos only). Still gradient placeholders: Private Tour Around Melbourne,
+  Winery Transfer, Golf Course Transfer, Point-to-Point Transfer.
+- Files NOT yet re-uploaded to the Xtourist repo — upload needed before these
+  changes go live on the preview link.

@@ -254,6 +254,14 @@ p { margin: 0 0 1.1rem; }
 .page-body ul { padding-left: 1.4rem; }
 .page-body li { margin-bottom: 0.6rem; }
 
+
+/* ---------- Watch (video) ---------- */
+.video-grid { display: grid; gap: 1.8rem; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); }
+.video-card { margin: 0; background: linear-gradient(180deg, var(--navy-800), var(--navy-950)); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; }
+.video-card video { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: cover; background: #000; }
+.video-card figcaption { padding: 1.3rem 1.5rem; font-size: 0.92rem; color: rgba(250, 247, 240, 0.72); }
+.video-card figcaption strong { display: block; font-family: var(--serif); font-size: 1.15rem; color: var(--cream-50); margin-bottom: 0.3rem; }
+
 /* ---------- Reveal animation ---------- */
 .reveal { opacity: 0; transform: translateY(28px); transition: opacity 0.8s ease, transform 0.8s ease; }
 .reveal.in { opacity: 1; transform: none; }
