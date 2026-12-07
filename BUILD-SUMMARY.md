@@ -4,9 +4,9 @@ dashboard audit. Ready to deploy on GitHub Pages. NOT deployed anywhere.
 Live site and FareHarbor were NOT touched.
 
 ## Files
-- `index.html` — home page: hero, 6 bookable tours, Transports section,
-  "More private tours" enquiry list, About, FAQ, Contact
-- `tours.html` — tours page with the same 6 bookable tours + Transports section
+- `index.html` — home page: hero, 6 bookable tours, Transports section (5 bookable
+  transfers + enquiry-only lines), "More private tours" enquiry list, About, FAQ, Contact
+- `tours.html` — tours page with the same 6 bookable tours + Transports section (5 bookable transfers + enquiry-only lines)
 - `terms.html` — Terms and Conditions (placeholder — full terms are those shown in FareHarbor at booking)
 - `styles.css` — navy + gold design, hand-rolled, no framework (plus
   `.tour-meta`, `.avail-note`, `.faq-list`/`.faq-item` styles)
@@ -23,7 +23,29 @@ Live site and FareHarbor were NOT touched.
 3. Puffing Billy & Dandenong Ranges Private Luxury Day Tour — From $1,581.82 — up to 6 guests, $1,500 base, 8h, 8:30am–4:30pm
 4. Phillip Island Penguin Parade Private Luxury Day Tour — From $2,108.04 — up to 6 guests, $1,999 base, 9h, 1pm–10pm
 5. Private Transfers / Pick-Up & Drop-Off (Melbourne & Airport) — From $263.64 — 1–5 guests, $250 base, 2-hour slots, 6am–6pm
-6. Private Tour Around Melbourne — From $2,108.04 — $1,999 / $2,500 tiers, 10h — listed with an "Ask Us" button (NOT Book Now) and a note that availability is still being confirmed: the dashboard shows online booking On but also "No availability schedules created yet". Do not promote it as bookable until availability is confirmed.
+6. Private Tour Around Melbourne — From $2,108.04 — $1,999 / $2,500 tiers, 10h,
+   8am and 11am starts — Book Now uses verified per-item link items/750994/
+   (fixed 2026-12-07: Monica is now Director in FareHarbor; the item was added
+   to the Default Booking Flow and price preview enabled, so it now appears on
+   the public booking page; bookable from 8 Dec 2026, daily 8am + 11am,
+   capacity 3)
+7. Airport Transfer — Melbourne Airport to CBD Hotel — From $263.64 — $250
+   (1–5 guests) / $350 (6–12 guests) base, 2h — items/778509/
+8. Airport Transfer — Tullamarine to Avalon Airport — From $369.09 — $350 /
+   $450 base, 2h — items/778510/
+9. Winery Transfer — Hotel to Yarra Valley Winery — From $369.09 — $350 /
+   $450 base, 8h — items/778511/
+10. Golf Course Transfer — Hotel to Golf Course — From $316.36 — $300 / $400
+    base, 8h — items/778512/
+11. Point-to-Point Transfer — Anywhere in Melbourne — From $263.64 — $250 /
+    $350 base, 2h — items/778513/
+
+All 11 items are live in FareHarbor (AR Luxury Tours, aroundmelbournetours)
+and on the public booking page
+`https://fareharbor.com/embeds/book/aroundmelbournetours/items/?full-items=yes`
+(11 items total). The 5 new transfers were created 2026-12-07 after Monica
+was upgraded to Director; all are Active, online booking On, Default Booking
+Flow, price preview ON.
 
 Every Book Now button links to
 `https://fareharbor.com/embeds/book/aroundmelbournetours/` (with
@@ -55,14 +77,16 @@ second Private Tour Around Melbourne — no prices set. They stay off the site
 until Monica decides to price, schedule and publish them.
 
 ## Transports section (index + tours)
-Private Transfers (bookable, above) plus enquiry-only lines, all "Ask us for
-a quote" with a mailto link — no prices invented, no fake Book Now: Airport ↔
-hotel transfers; Melbourne Airport (Tullamarine) ↔ Avalon Airport; Hotel →
-Yarra Valley winery; Hotel → golf course (any Melbourne course); point-to-point
-transfers anywhere in Melbourne. Fleet note: 5-seater up to 5 guests,
-12-seater for 6–12. Draft transport prices for FareHarbor are in
-~/workspace/fareharbor-around-melbourne/utilisation-and-transports-plan-2026-12-07.md
-— proposals only, NOT on the site.
+Five transfers are bookable online with Book Now buttons to their verified
+per-item FareHarbor URLs (items/778509/–778513/, above). The enquiry-only
+lines that remain, all "Ask us for a quote" with a mailto link — no prices
+invented, no fake Book Now: Werribee → Melbourne Airport (Tullamarine);
+Werribee → Avalon Airport; west side of Melbourne → airport (Werribee,
+Tarneit, Truganina, Point Cook, Hoppers Crossing, Footscray, Sunshine);
+school transfers; party transfers Geelong ↔ Melbourne CBD; limousine hire.
+Fleet note: 5-seater up to 5 guests, 12-seater for 6–12. School, Geelong
+party and limousine transfers still have NO approved prices — do not list
+prices for them until Monica gives them.
 
 ## SEO + AEO
 - Title + meta description on index and tours pages (tours page updated to
@@ -121,11 +145,28 @@ Dive, Twelve Apostles Helicopter Option.
   7 Dec was rejected by FareHarbor; Monica signed in herself for the audit).
 - No real Phillip Island, Puffing Billy or transfers photo — gradient
   placeholders used (see above). Swap in Monica's real photos when available.
-- Private Tour Around Melbourne availability: dashboard says "No availability
-  schedules created yet" — verify before promoting it as bookable.
+- Private Tour Around Melbourne availability: RESOLVED 2026-12-07 — bookable
+  from 8 Dec 2026, daily 8am + 11am, capacity 3; added to Default Booking Flow
+  with price preview ON; now live on the public booking page and on this site
+  with a Book Now button (items/750994/).
 - Deploy step (GitHub repo under Xtourist + Pages + DNS) is in progress
   separately; the new site must be re-uploaded from this corrected version,
   not the first build. Nothing has been deployed.
+
+## Update 2026-12-07 17:03 — 5 new transfers live + Private Tour fixed
+- Monica is now Director in FareHarbor (upgraded via Rahul's login). Item
+  750994 fixed (Default Booking Flow + price preview) and live at From
+  $2,108.04; site card changed from "Ask Us" to Book Now (items/750994/),
+  availability note removed.
+- 5 new transport items live in FareHarbor and added as bookable cards in the
+  Transports section on both pages (items/778509/–778513/): Airport → CBD
+  Hotel From $263.64, Tullamarine → Avalon From $369.09, Winery From $369.09,
+  Golf From $316.36, Point-to-Point From $263.64. The five matching
+  enquiry-only lines were removed from the Transports list (no duplication);
+  Werribee, west-side, school, Geelong party and limousine lines stay
+  enquiry-only. FAQ "How do I book a transfer?" updated on both pages.
+- Files NOT yet re-uploaded to the Xtourist repo — upload needed before these
+  changes go live on the preview link.
 
 ## Update 2026-12-07 14:34 — transfer markets (Monica approved)
 - Transports section expanded on both pages: Werribee → Tullamarine/Avalon, west-side suburbs (Werribee, Tarneit, Truganina, Point Cook, Hoppers Crossing, Footscray, Sunshine) → airport, school transfers, Geelong ↔ Melbourne CBD party transfers, limousine hire — all enquiry-only "Ask us for a quote", no prices invented, no fake Book Now.
