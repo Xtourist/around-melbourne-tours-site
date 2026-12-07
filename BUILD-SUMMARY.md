@@ -4,9 +4,9 @@ dashboard audit. Ready to deploy on GitHub Pages. NOT deployed anywhere.
 Live site and FareHarbor were NOT touched.
 
 ## Files
-- `index.html` — home page: hero, 6 bookable tours, Transports section (5 bookable
-  transfers + enquiry-only lines), "More private tours" enquiry list, About, FAQ, Contact
-- `tours.html` — tours page with the same 6 bookable tours + Transports section (5 bookable transfers + enquiry-only lines)
+- `index.html` — home page: hero, 19 bookable tours (6 original + 13 added 2026-12-07), Transports section (5 bookable
+  transfers + enquiry-only lines), "More private tours" enquiry list (now 4 tours still not bookable online), About, FAQ, Contact
+- `tours.html` — tours page with the same 19 bookable tours + Transports section (5 bookable transfers + enquiry-only lines)
 - `terms.html` — Terms and Conditions (placeholder — full terms are those shown in FareHarbor at booking)
 - `styles.css` — navy + gold design, hand-rolled, no framework (plus
   `.tour-meta`, `.avail-note`, `.faq-list`/`.faq-item` styles)
@@ -172,3 +172,33 @@ Dive, Twelve Apostles Helicopter Option.
 - Transports section expanded on both pages: Werribee → Tullamarine/Avalon, west-side suburbs (Werribee, Tarneit, Truganina, Point Cook, Hoppers Crossing, Footscray, Sunshine) → airport, school transfers, Geelong ↔ Melbourne CBD party transfers, limousine hire — all enquiry-only "Ask us for a quote", no prices invented, no fake Book Now.
 - FAQ expanded (10 Q&As on index, 7 on tours) with matching FAQPage JSON-LD; titles/meta now cover airport transfers, Werribee, Geelong. No 24/7, flight-tracking, meet-and-greet, rating or experience claims added.
 - Tour prices unchanged (6 bookable tours at audit prices). Files NOT yet re-uploaded to the Xtourist repo — upload needed before these changes go live on the preview link.
+
+## Update 2026-12-07 19:39 — 13 more tours live + listed
+- All 13 tours below were verified live on the public FareHarbor booking page
+  (24 items total, checked 2026-12-07 19:38 AEDT) and added as bookable cards
+  with Book Now buttons to their verified per-item URLs, on both pages.
+  Existing cards and prices unchanged.
+12. Puffing Billy & Penguin Parade Private Day Tour — From $1,479.53 — items/778514/ — 12h
+13. Private Customizable Day Tour — From $1,183.20 — items/778515/ — 10h
+14. Grampians Private Day Tour — From $2,161.82 — items/778516/ — 12.5h
+15. Great Ocean Road Glimpse Private Tour — From $1,212.73 — items/778517/ — 6h (does not visit the Twelve Apostles — stated on the card)
+16. Private Cruise Shore Excursion — From $1,740 — items/778519/ — 7h, from Station Pier
+17. Mornington Peninsula Private Tour — From $1,529.09 — items/778520/ — 10h, Hot Springs tier $1,850
+18. Sovereign Hill & Ballarat Private Tour — From $1,529.09 — items/778522/ — 8h (no photo yet — Monica's real photos still needed; no stock/AI image used)
+19. 2-Day Great Ocean Road & Grampians Private Tour — From $3,690.91 — items/778523/ — 2 days
+20. Shipwreck Coast Private Day Tour — From $2,056.36 — items/778524/ — 11h (Bay of Islands photo)
+21. Great Ocean Road Deep Dive Private Tour — From $2,056.36 — items/778526/ — 12h, reverse + Otways (Twelve Apostles photo)
+22. 3-Day Great Ocean Road Adventure — From $5,220 — items/752372/ — 3 days, small group of 5
+23. Melbourne Wine Tasting Tour — From $1,740 — items/752370/ — 9h, Yarra Valley
+24. Sunset City Tour — From $1,212.73 — items/752371/ — 8h, half-day $1,150 / full-day $1,550
+- 2-Day and 3-Day cards say "Overnight accommodation and meals arranged to suit
+  your group" — they do NOT claim accommodation or meals are included.
+- Photos: real Wikimedia photos used only where accurate (Bay of Islands for
+  Shipwreck Coast, Twelve Apostles for Deep Dive). Glimpse uses a gradient
+  placeholder, not a Twelve Apostles photo, because it does not visit them.
+  All other new cards use gradient placeholders — no AI/stock venue images.
+- The index "More private tours" enquiry list was trimmed to the 4 tours still
+  not bookable online: GOR Private Reverse, Penguin Parade Private, Dandenong
+  & Puffing Billy Private, Twelve Apostles Helicopter Option (add-on).
+- Files NOT yet re-uploaded to the Xtourist repo — upload needed before these
+  changes go live on the preview link.
